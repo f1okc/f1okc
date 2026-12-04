@@ -14,6 +14,7 @@ Single-file website developer with experience working with APIs and small server
 ## Upcoming Projects
 
 - The Proton Archives File Dump
+- Finishing the Scratch Views CDN library
 
 ## Languages I Work With
 
