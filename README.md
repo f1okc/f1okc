@@ -2,19 +2,36 @@
 
 Single-file website developer with experience working with APIs and small servers.
 
-## Projects I Own or Help With
+## Main Projects I Own/Help With
+
+# Proxies/Unblockers
 
 - [District](https://github.com/f1okc/District) — Owner
 - [The Proton Archives](https://github.com/f1okc/The-Proton-Archives) — Owner
+
+# Tools
+
 - [Solidify](https://github.com/f1okc/Solidify) — Owner
-- [Public CDN](https://github.com/Public-CDN) — Owner
+
+# Games
+
+- [](https://github.com/f1okc/Solidify) — Owner
+
+## My APIs & Libraries
+
 - [GMLibs](https://github.com/GMLibs) — Owner
-- [StudioCraft](https://github.com/StudioCraftWeb) — Owner
+- [Public CDN](https://github.com/Public-CDN) — Owner
+- [ScratchViews CDN](https://github.com/f1okc/Scratch-Views-CDN) — Owner
+
+## Studios
+
+- [GMLibs](https://github.com/GMLibs) — Owner
+- [Public CDN](https://github.com/Public-CDN) — Owner
 
 ## Upcoming Projects
 
-- The Proton Archives File Dump
-- Finishing the Scratch Views CDN library
+- District Lite
+- Finishing District
 
 ## Languages I Work With
 
