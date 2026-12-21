@@ -4,13 +4,10 @@ Single-file website developer with experience working with APIs and small server
 
 ## Main Projects I Own/Help With
 
-# Proxies/Unblockers
+# Proxies/Unblockers (With Tools)
 
 - [District](https://github.com/f1okc/District) — Owner
 - [The Proton Archives](https://github.com/f1okc/The-Proton-Archives) — Owner
-
-# Tools
-
 - [Solidify](https://github.com/f1okc/Solidify) — Owner
 
 # Games
