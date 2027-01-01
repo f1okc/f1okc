@@ -1,6 +1,6 @@
 # f1okc
 
-Single-file website developer with experience working with APIs and small servers.
+Website developer with experience working with APIs and small servers.
 
 ## Main Projects I Own/Help With
 
