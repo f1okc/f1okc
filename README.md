@@ -8,6 +8,8 @@ Website developer with experience working with APIs and small servers.
 
 - [District](https://github.com/f1okc/District) — Proxy Site - Owner
 - [Solidify](https://github.com/f1okc/Solidify) — Code -> SVG Compiler - Owner
+- [Industry](https://github.com/f1okc/Industry) — Single file Proxy Site - Owner
+- [Sprocket](https://github.com/f1okc/Sprocket) — Proxy Engine - Owner
 
 ## Upcoming Projects
 
